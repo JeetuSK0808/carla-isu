@@ -1,0 +1,98 @@
+{
+  "clean": {
+    "sim": {
+      "n": 250,
+      "accuracy": 0.9996167113836719,
+      "exact": 0.992
+    },
+    "real": {
+      "n": 6,
+      "accuracy": 0.93,
+      "exact": 0.5
+    }
+  },
+  "photometric_x1.0": {
+    "sim": {
+      "n": 250,
+      "accuracy": 0.9980835569183595,
+      "exact": 0.96
+    },
+    "real": {
+      "n": 6,
+      "accuracy": 0.93,
+      "exact": 0.5
+    }
+  },
+  "photometric_x1.5": {
+    "sim": {
+      "n": 250,
+      "accuracy": 0.9961671138367191,
+      "exact": 0.924
+    },
+    "real": {
+      "n": 6,
+      "accuracy": 0.93,
+      "exact": 0.5
+    }
+  },
+  "jpeg_q15": {
+    "sim": {
+      "n": 250,
+      "accuracy": 0.9969336910693752,
+      "exact": 0.94
+    },
+    "real": {
+      "n": 6,
+      "accuracy": 0.93,
+      "exact": 0.5
+    }
+  },
+  "blur_r3": {
+    "sim": {
+      "n": 250,
+      "accuracy": 0.9961671138367191,
+      "exact": 0.92
+    },
+    "real": {
+      "n": 6,
+      "accuracy": 0.93,
+      "exact": 0.5
+    }
+  },
+  "greyscale": {
+    "sim": {
+      "n": 250,
+      "accuracy": 0.9998083556918359,
+      "exact": 0.996
+    },
+    "real": {
+      "n": 6,
+      "accuracy": 0.91,
+      "exact": 0.3333333333333333
+    }
+  },
+  "camera_shift_5pct_zoom0.9": {
+    "sim": {
+      "n": 250,
+      "accuracy": 1.0,
+      "exact": 1.0
+    },
+    "real": {
+      "n": 6,
+      "accuracy": 0.92,
+      "exact": 0.5
+    }
+  },
+  "camera_zoom1.15": {
+    "sim": {
+      "n": 250,
+      "accuracy": 0.9996167113836719,
+      "exact": 0.992
+    },
+    "real": {
+      "n": 6,
+      "accuracy": 0.94,
+      "exact": 0.6666666666666666
+    }
+  }
+}

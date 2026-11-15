@@ -1,0 +1,310 @@
+{
+  "source_report": "qwen-described_heldout.json",
+  "dropped_withheld_rows": 30,
+  "vocabulary_unchanged": true,
+  "all": {
+    "scenes": 280,
+    "accuracy": 0.21045576407506703,
+    "accuracy_ci95": [
+      0.17407659529716457,
+      0.24426273698591938
+    ],
+    "feature_match_rate_mean": 0.2091597296199795,
+    "scene_exact_match": 0.0,
+    "scene_exact_match_ci95": [
+      0.0,
+      0.0
+    ],
+    "correct_features": 942,
+    "evaluated_features": 4476,
+    "latency_seconds_mean": 18.431033860989242,
+    "per_feature_accuracy": {
+      "baby": {
+        "accuracy": 0.046357615894039736,
+        "evaluated": 151
+      },
+      "baby_seat": {
+        "accuracy": 0.34285714285714286,
+        "evaluated": 280
+      },
+      "baby_seat_orientation": {
+        "accuracy": 0.026490066225165563,
+        "evaluated": 151
+      },
+      "codriver_safety_belt": {
+        "accuracy": 0.31666666666666665,
+        "evaluated": 60
+      },
+      "colabottle_codriver_seat": {
+        "accuracy": 0.3142857142857143,
+        "evaluated": 280
+      },
+      "colacan_codriver_seat": {
+        "accuracy": 0.2571428571428571,
+        "evaluated": 280
+      },
+      "driver_emotion": {
+        "accuracy": 0.19642857142857142,
+        "evaluated": 280
+      },
+      "driver_phone": {
+        "accuracy": 0.30714285714285716,
+        "evaluated": 280
+      },
+      "driver_safety_belt": {
+        "accuracy": 0.1392857142857143,
+        "evaluated": 280
+      },
+      "passenger_codriver": {
+        "accuracy": 0.17142857142857143,
+        "evaluated": 280
+      },
+      "passenger_codriver_emotion": {
+        "accuracy": 0.2833333333333333,
+        "evaluated": 60
+      },
+      "passenger_rear_left_emotion": {
+        "accuracy": 0.2204724409448819,
+        "evaluated": 127
+      },
+      "passenger_rear_left_safety_belt": {
+        "accuracy": 0.2283464566929134,
+        "evaluated": 127
+      },
+      "passenger_rear_left_tshirt_color": {
+        "accuracy": 0.2125984251968504,
+        "evaluated": 127
+      },
+      "passenger_rear_right_safety_belt": {
+        "accuracy": 0.21014492753623187,
+        "evaluated": 138
+      },
+      "passenger_rear_right_tshirt_color": {
+        "accuracy": 0.16666666666666666,
+        "evaluated": 138
+      },
+      "passenger_rear_seat_left": {
+        "accuracy": 0.14642857142857144,
+        "evaluated": 280
+      },
+      "passenger_rear_seat_right": {
+        "accuracy": 0.1392857142857143,
+        "evaluated": 280
+      },
+      "phone_codriver_seat": {
+        "accuracy": 0.2892857142857143,
+        "evaluated": 280
+      },
+      "phone_codriver_seat_color": {
+        "accuracy": 0.5909090909090909,
+        "evaluated": 44
+      },
+      "suitcase": {
+        "accuracy": 0.20714285714285716,
+        "evaluated": 280
+      },
+      "suitcase_location": {
+        "accuracy": 0.0948905109489051,
+        "evaluated": 137
+      },
+      "suitcase_pose": {
+        "accuracy": 0.125,
+        "evaluated": 136
+      }
+    }
+  },
+  "real": {
+    "scenes": 30,
+    "accuracy": 0.05459057071960298,
+    "accuracy_ci95": [
+      0.0,
+      0.13776801461325264
+    ],
+    "feature_match_rate_mean": 0.05444444444444444,
+    "scene_exact_match": 0.0,
+    "scene_exact_match_ci95": [
+      0.0,
+      0.0
+    ],
+    "correct_features": 22,
+    "evaluated_features": 403,
+    "latency_seconds_mean": 23.184566670866722,
+    "per_feature_accuracy": {
+      "baby": {
+        "accuracy": 0.05263157894736842,
+        "evaluated": 19
+      },
+      "baby_seat": {
+        "accuracy": 0.06666666666666667,
+        "evaluated": 30
+      },
+      "baby_seat_orientation": {
+        "accuracy": 0.0,
+        "evaluated": 19
+      },
+      "colabottle_codriver_seat": {
+        "accuracy": 0.06666666666666667,
+        "evaluated": 30
+      },
+      "colacan_codriver_seat": {
+        "accuracy": 0.06666666666666667,
+        "evaluated": 30
+      },
+      "driver_emotion": {
+        "accuracy": 0.03333333333333333,
+        "evaluated": 30
+      },
+      "driver_phone": {
+        "accuracy": 0.03333333333333333,
+        "evaluated": 30
+      },
+      "driver_safety_belt": {
+        "accuracy": 0.03333333333333333,
+        "evaluated": 30
+      },
+      "passenger_codriver": {
+        "accuracy": 0.03333333333333333,
+        "evaluated": 30
+      },
+      "passenger_rear_seat_left": {
+        "accuracy": 0.06666666666666667,
+        "evaluated": 30
+      },
+      "passenger_rear_seat_right": {
+        "accuracy": 0.06666666666666667,
+        "evaluated": 30
+      },
+      "phone_codriver_seat": {
+        "accuracy": 0.06666666666666667,
+        "evaluated": 30
+      },
+      "phone_codriver_seat_color": {
+        "accuracy": 0.2,
+        "evaluated": 5
+      },
+      "suitcase": {
+        "accuracy": 0.06666666666666667,
+        "evaluated": 30
+      },
+      "suitcase_location": {
+        "accuracy": 0.06666666666666667,
+        "evaluated": 15
+      },
+      "suitcase_pose": {
+        "accuracy": 0.06666666666666667,
+        "evaluated": 15
+      }
+    }
+  },
+  "synthetic": {
+    "scenes": 250,
+    "accuracy": 0.22587773140191506,
+    "accuracy_ci95": [
+      0.18916578851590404,
+      0.26202243826143984
+    ],
+    "feature_match_rate_mean": 0.2277255638410437,
+    "scene_exact_match": 0.0,
+    "scene_exact_match_ci95": [
+      0.0,
+      0.0
+    ],
+    "correct_features": 920,
+    "evaluated_features": 4073,
+    "latency_seconds_mean": 17.860609923803946,
+    "per_feature_accuracy": {
+      "baby": {
+        "accuracy": 0.045454545454545456,
+        "evaluated": 132
+      },
+      "baby_seat": {
+        "accuracy": 0.376,
+        "evaluated": 250
+      },
+      "baby_seat_orientation": {
+        "accuracy": 0.030303030303030304,
+        "evaluated": 132
+      },
+      "codriver_safety_belt": {
+        "accuracy": 0.31666666666666665,
+        "evaluated": 60
+      },
+      "colabottle_codriver_seat": {
+        "accuracy": 0.344,
+        "evaluated": 250
+      },
+      "colacan_codriver_seat": {
+        "accuracy": 0.28,
+        "evaluated": 250
+      },
+      "driver_emotion": {
+        "accuracy": 0.216,
+        "evaluated": 250
+      },
+      "driver_phone": {
+        "accuracy": 0.34,
+        "evaluated": 250
+      },
+      "driver_safety_belt": {
+        "accuracy": 0.152,
+        "evaluated": 250
+      },
+      "passenger_codriver": {
+        "accuracy": 0.188,
+        "evaluated": 250
+      },
+      "passenger_codriver_emotion": {
+        "accuracy": 0.2833333333333333,
+        "evaluated": 60
+      },
+      "passenger_rear_left_emotion": {
+        "accuracy": 0.2204724409448819,
+        "evaluated": 127
+      },
+      "passenger_rear_left_safety_belt": {
+        "accuracy": 0.2283464566929134,
+        "evaluated": 127
+      },
+      "passenger_rear_left_tshirt_color": {
+        "accuracy": 0.2125984251968504,
+        "evaluated": 127
+      },
+      "passenger_rear_right_safety_belt": {
+        "accuracy": 0.21014492753623187,
+        "evaluated": 138
+      },
+      "passenger_rear_right_tshirt_color": {
+        "accuracy": 0.16666666666666666,
+        "evaluated": 138
+      },
+      "passenger_rear_seat_left": {
+        "accuracy": 0.156,
+        "evaluated": 250
+      },
+      "passenger_rear_seat_right": {
+        "accuracy": 0.148,
+        "evaluated": 250
+      },
+      "phone_codriver_seat": {
+        "accuracy": 0.316,
+        "evaluated": 250
+      },
+      "phone_codriver_seat_color": {
+        "accuracy": 0.6410256410256411,
+        "evaluated": 39
+      },
+      "suitcase": {
+        "accuracy": 0.224,
+        "evaluated": 250
+      },
+      "suitcase_location": {
+        "accuracy": 0.09836065573770492,
+        "evaluated": 122
+      },
+      "suitcase_pose": {
+        "accuracy": 0.1322314049586777,
+        "evaluated": 121
+      }
+    }
+  }
+}

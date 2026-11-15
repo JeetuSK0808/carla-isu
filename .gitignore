@@ -1,0 +1,15 @@
+.venv/
+data/
+upstream/
+logs/
+runs/*
+!runs/pilot1_attn_v2/
+!runs/pilot2_grid_v2/
+!runs/pilot3_crop_v2/
+runs/*/model.pt
+submission/carla/weights/
+tests/smoke_data/
+__pycache__/
+*.pyc
+.DS_Store
+*.evaluator.log

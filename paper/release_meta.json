@@ -1,0 +1,27 @@
+{
+ "tag": "v3",
+ "ParamsM": "22.9",
+ "ReadoutM": "1.1",
+ "train_sizes": {
+  "final_v3": [
+   6030,
+   30
+  ],
+  "fold0_v3": [
+   5774,
+   24
+  ]
+ },
+ "weights": {
+  "count": 6,
+  "bytes": 275008218,
+  "files": [
+   "00_final_v3.pt",
+   "01_fold0_v3.pt",
+   "02_fold1_v3.pt",
+   "03_fold2_v3.pt",
+   "04_fold3_v3.pt",
+   "05_fold4_v3.pt"
+  ]
+ }
+}

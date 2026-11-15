@@ -1,0 +1,117 @@
+{
+  "old": "v3",
+  "new": "frozenL",
+  "photo_accuracy": {
+    "v3": 0.9623430962343096,
+    "frozenL": 0.9539748953974896
+  },
+  "photo_diff": -0.008368200836819994,
+  "photo_diff_ci95": [
+    -0.02580784204671864,
+    0.006224066390041472
+  ],
+  "photos_better": 2,
+  "photos_worse": 3,
+  "render_accuracy_mean": {
+    "v3": 0.9992717516289765,
+    "frozenL": 1.0
+  },
+  "adopt": false,
+  "per_feature_photos": {
+    "baby": {
+      "v3": 1.0,
+      "frozenL": 1.0,
+      "n": 19
+    },
+    "baby_seat": {
+      "v3": 1.0,
+      "frozenL": 1.0,
+      "n": 30
+    },
+    "baby_seat_orientation": {
+      "v3": 1.0,
+      "frozenL": 1.0,
+      "n": 19
+    },
+    "colabottle_codriver_seat": {
+      "v3": 1.0,
+      "frozenL": 0.9666666666666667,
+      "n": 30
+    },
+    "colacan_codriver_seat": {
+      "v3": 1.0,
+      "frozenL": 1.0,
+      "n": 30
+    },
+    "driver_emotion": {
+      "v3": 0.7,
+      "frozenL": 0.8,
+      "n": 30
+    },
+    "driver_gender": {
+      "v3": 0.9666666666666667,
+      "frozenL": 1.0,
+      "n": 30
+    },
+    "driver_phone": {
+      "v3": 0.8666666666666667,
+      "frozenL": 0.9,
+      "n": 30
+    },
+    "driver_safety_belt": {
+      "v3": 0.8666666666666667,
+      "frozenL": 0.7666666666666667,
+      "n": 30
+    },
+    "driver_tshirt_color": {
+      "v3": 1.0,
+      "frozenL": 1.0,
+      "n": 30
+    },
+    "passenger_codriver": {
+      "v3": 1.0,
+      "frozenL": 1.0,
+      "n": 30
+    },
+    "passenger_rear_seat_left": {
+      "v3": 1.0,
+      "frozenL": 1.0,
+      "n": 30
+    },
+    "passenger_rear_seat_right": {
+      "v3": 1.0,
+      "frozenL": 1.0,
+      "n": 30
+    },
+    "phone_codriver_seat": {
+      "v3": 1.0,
+      "frozenL": 0.9333333333333333,
+      "n": 30
+    },
+    "phone_codriver_seat_color": {
+      "v3": 1.0,
+      "frozenL": 0.6,
+      "n": 5
+    },
+    "suitcase": {
+      "v3": 1.0,
+      "frozenL": 1.0,
+      "n": 30
+    },
+    "suitcase_color": {
+      "v3": 1.0,
+      "frozenL": 0.9333333333333333,
+      "n": 15
+    },
+    "suitcase_location": {
+      "v3": 1.0,
+      "frozenL": 1.0,
+      "n": 15
+    },
+    "suitcase_pose": {
+      "v3": 1.0,
+      "frozenL": 1.0,
+      "n": 15
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "warps": {
+    "id": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "zoom_out": [
+      0.92,
+      0.0,
+      0.0
+    ],
+    "zoom_in": [
+      1.08,
+      0.0,
+      0.0
+    ],
+    "shift_a": [
+      1.0,
+      0.03,
+      0.02
+    ],
+    "shift_b": [
+      1.0,
+      -0.03,
+      -0.02
+    ]
+  },
+  "sets": {
+    "identity": [
+      "id"
+    ],
+    "zoom3": [
+      "id",
+      "zoom_out",
+      "zoom_in"
+    ],
+    "shift3": [
+      "id",
+      "shift_a",
+      "shift_b"
+    ],
+    "all5": [
+      "id",
+      "zoom_out",
+      "zoom_in",
+      "shift_a",
+      "shift_b"
+    ]
+  },
+  "results": {
+    "identity": {
+      "pooled_accuracy": 0.998607347184583,
+      "real_accuracy": 0.9623430962343096,
+      "synthetic_accuracy": 0.9992717516289766,
+      "counts": {
+        "real": [
+          460,
+          478
+        ],
+        "synthetic": [
+          26071,
+          26090
+        ]
+      }
+    },
+    "zoom3": {
+      "pooled_accuracy": 0.9982309545317676,
+      "real_accuracy": 0.9602510460251046,
+      "synthetic_accuracy": 0.9989267918742814,
+      "counts": {
+        "real": [
+          459,
+          478
+        ],
+        "synthetic": [
+          26062,
+          26090
+        ]
+      }
+    },
+    "shift3": {
+      "pooled_accuracy": 0.9989084613068353,
+      "real_accuracy": 0.9623430962343096,
+      "synthetic_accuracy": 0.9995783825220391,
+      "counts": {
+        "real": [
+          460,
+          478
+        ],
+        "synthetic": [
+          26079,
+          26090
+        ]
+      }
+    },
+    "all5": {
+      "pooled_accuracy": 0.9984567901234568,
+      "real_accuracy": 0.9602510460251046,
+      "synthetic_accuracy": 0.9991567650440782,
+      "counts": {
+        "real": [
+          459,
+          478
+        ],
+        "synthetic": [
+          26068,
+          26090
+        ]
+      }
+    }
+  },
+  "chosen": "shift3"
+}

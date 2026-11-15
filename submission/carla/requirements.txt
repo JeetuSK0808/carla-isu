@@ -1,0 +1,4 @@
+# Installed on top of isu-challenge-base (Python 3.11, torch 2.6.0 CUDA 12.4, torchvision, transformers 4.x).
+timm==1.0.30
+safetensors>=0.4
+pyyaml>=6.0
